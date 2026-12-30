@@ -1,0 +1,9 @@
+# data/ 为课程统一提供，仅本地使用，不纳入 Git 仓库
+data/
+
+# Python 与工具缓存
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db
+*.pyc
